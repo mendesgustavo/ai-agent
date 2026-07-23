@@ -1,0 +1,15 @@
+# Arquivos de ambiente e chaves
+.env
+*.env
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Dados locais/temporários
+vectorstore_db/
