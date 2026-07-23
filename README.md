@@ -14,6 +14,6 @@ Aplicação desenvolvida para responder a perguntas sobre manuais e relatórios 
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/SEU_USUARIO/agente-leitor-documentos.git](https://github.com/SEU_USUARIO/agente-leitor-documentos.git)
-   cd agente-leitor-documentos
+   git clone [https://github.com/mendesgustavo/ai-agent.git](https://github.com/mendesgustavo/ai-agent.git)
+   cd ai-agent
    ```
